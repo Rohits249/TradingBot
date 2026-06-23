@@ -1,0 +1,4 @@
+ema_fast: [7, 9, 11]
+ema_slow: [18, 20, 24]
+stop_buffer: [0.03, 0.05, 0.08]
+min_bar_range_pct: [0.001, 0.0015, 0.0025]

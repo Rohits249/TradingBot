@@ -1,0 +1,28 @@
+ticker: SOXL
+timeframe: 5min
+timezone: America/New_York
+
+indicators:
+  ema_fast: 9
+  ema_slow: 20
+  vol_ma: 50
+
+filters:
+  no_trade_window_et: ["11:00", "12:00"]
+  chase_max_pct_from_ema20: 0.005
+  min_bar_range_pct: 0.0015
+
+entry:
+  swing_lookback: 5
+  stop_buffer: 0.05
+
+risk:
+  starting_equity: 25000.0
+  risk_per_trade_pct: 0.01
+  max_trades_per_day: 3
+  cooldown_bars_after_stop: 3
+  eod_flat_time_et: "15:55"
+
+costs:
+  slippage_bps: 5
+  commission_per_trade: 0.0
