@@ -1,6 +1,6 @@
 # Trading — a Python backtest & paper-trading framework
 
-[![CI](https://github.com/rohits249/trading/actions/workflows/ci.yml/badge.svg)](https://github.com/rohits249/trading/actions/workflows/ci.yml)
+[![CI](https://github.com/rohits249/TradingBot/actions/workflows/ci.yml/badge.svg)](https://github.com/rohits249/TradingBot/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue.svg)](https://www.python.org/)
 [![License: Source-Available](https://img.shields.io/badge/license-source--available%20%E2%80%94%20all%20rights%20reserved-red.svg)](LICENSE)
 
